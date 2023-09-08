@@ -4,10 +4,10 @@
 
 ## End To End Game Flow
 
-![Complete Game Flow](/images/gameflow/complete-game-flow.svg)
+![Complete Game Flow](https://github.com/step-9/cluedo-bloodhounds/wiki/images/gameflow/complete-game-flow.svg)
 
 ## Setup
 
-![Game Setup](/images/gameflow/setup.svg)
+![Game Setup](https://github.com/step-9/cluedo-bloodhounds/wiki/images/gameflow/setup.svg)
 
 [Go To Top](#game-flow)
