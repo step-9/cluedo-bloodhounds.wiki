@@ -4,10 +4,9 @@
 
 - [Game Page](#game_page)
 
-### Accuse
+### How to Accuse
 
-- [accuse 1](#accuse-1)
-- [accuse 2](#accuse-2)
+- [accuse](#accuse)
 
 ### Initial Board MS Turn
 
@@ -82,14 +81,6 @@
 
 - [waiting for invalidation 1](#waiting-for-invalidation-1)
 - [waiting for invalidation 2](#waiting-for-invalidation-2)
-
-## accuse 1
-
-![## accuse 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/accuse-1.png)
-
-## accuse 2
-
-![## accuse 2](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/accuse-2.png)
 
 ## accuse
 
