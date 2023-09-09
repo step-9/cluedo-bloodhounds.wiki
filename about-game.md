@@ -1,11 +1,9 @@
-# Home
+# About The Game
 
-- [About Game](#about-the-game)
+- [The Case File](#the-case-file)
 - [Game Flow](https://github.com/step-9/cluedo-bloodhounds/wiki/game-flow)
 - [User Journey](https://github.com/step-9/cluedo-bloodhounds/wiki/user-journey)
 - [Mockups](https://github.com/step-9/cluedo-bloodhounds/wiki/mockups)
-
-## About The Game
 
 ### The Case File
 
@@ -118,3 +116,5 @@ you must stop and ask a question whenever you enter a room.
   the murder!
 
 - No, I Got Something Wrong - Oops! You’ve made a mistake and you are Stranded! You will have to continue the game and answer further suspicions.
+
+[Go To Top](#about-the-game)
