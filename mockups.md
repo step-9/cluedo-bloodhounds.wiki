@@ -88,7 +88,7 @@
 
 ## before_gamepage
 
-![## before gamepage](/images/mockups/before_gamepage.jpeg)
+![## before gamepage](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/before_gamepage.jpeg)
 
 ## accuse
 
