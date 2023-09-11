@@ -1,5 +1,9 @@
 # Mockups
 
+### Home Page, Join & Host Page, About Game Page
+
+- [Home Page, Join & Host Page, About Game Page](#before_gamepage)
+
 ### Game Page
 
 - [Game Page](#game_page)
@@ -81,6 +85,10 @@
 
 - [waiting for invalidation 1](#waiting-for-invalidation-1)
 - [waiting for invalidation 2](#waiting-for-invalidation-2)
+
+## before_gamepage
+
+![## before gamepage](/images/mockups/before_gamepage.jpeg)
 
 ## accuse
 
