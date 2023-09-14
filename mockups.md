@@ -8,10 +8,6 @@
 
 - [Game Page](#game_page)
 
-### How to Accuse
-
-- [accuse](#accuse)
-
 ### Initial Board MS Turn
 
 - [initial board m.s turn 1](#initial-board-ms-turn-1)
@@ -46,6 +42,10 @@
 ### Current Player already in a room
 
 - [current player already in a new room](#current-player-already-in-a-new-room)
+
+### How to Accuse
+
+- [accuse](#accuse)
 
 ### Correct Accusation
 
