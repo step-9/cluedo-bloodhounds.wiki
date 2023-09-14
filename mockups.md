@@ -35,10 +35,6 @@
 
 - [current player choose suspect or weapon 3](#current-player-choose-suspect-or-weapon-3)
 
-### After Invalidation
-
-- [after invalidation](#after-invalidation)
-
 ### Current Player already in a room
 
 - [current player already in a new room](#current-player-already-in-a-new-room)
@@ -92,23 +88,17 @@
 
 ## accuse
 
+![## after invalidation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-or-no-invalidation-1.png)
+
+![## after invalidation 2](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-or-no-invalidation-2.png)
+
 ![## accuse](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/accuse.png)
 
-## after invalidation or no invalidation 1
+![## after invalidation 3](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-or-no-invalidation-3.png)
 
-![## after invalidation or no invalidation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-1.png)
+## after invalidation
 
-## after invalidation or no invalidation 2
-
-![## after invalidation or no invalidation 2](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-2.png)
-
-## after invalidation or no invalidation 3
-
-![## after invalidation or no invalidation 3](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-3.png)
-
-## after invalidation or no invalidation
-
-![## after invalidation or no invalidation](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation.png)
+![## after invalidation](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/after-invalidation-or-no-invalidation.png)
 
 ## current player already in a new room
 
