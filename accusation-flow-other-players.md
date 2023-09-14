@@ -2,4 +2,4 @@
 
 # Accusation Correct
 
-![## current player view page correct accusation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/current-player-viewpage-correct-accusation-1.png)
+![## current player view page correct accusation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/correct-accusation-popup-for-other-players.png)
