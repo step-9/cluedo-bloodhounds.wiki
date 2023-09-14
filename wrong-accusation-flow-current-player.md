@@ -14,4 +14,4 @@
 
 # Accusation Wrong
 
-![## current player viewpage wrong accusation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/current-player-viewpage-wrong-accusation-1.png)
+![## current player view page wrong accusation 1](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/current-player-viewpage-wrong-accusation-1.png)
