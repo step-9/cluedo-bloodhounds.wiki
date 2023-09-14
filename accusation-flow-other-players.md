@@ -6,4 +6,4 @@
 
 # Accusation Wrong
 
-![## wrong accusation](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/wrong-accusation-popup-for-other-players.png)
+![## wrong accusation](https://github.com/step-9/cluedo-bloodhounds/wiki/images/mockups/wrong-accusation-for-other-players.png)
