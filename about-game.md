@@ -51,29 +51,17 @@ To win the game you must find out three things about the murder:
 
 #### How To Win
 
-Solve the murder! To win you must be the first player to find out which suspect, weapon
-and room cards are in the Murder Envelope.
+Solve the murder! To win you must be the first player to find out the suspect, weapon and the room involved in the murder.
 
 #### On your turn, roll dice, move and enter a room
 
-- Roll the dice and move your character pawn that number of spaces around the board.
-  (Or, if your pawn was moved by another player since your last turn, you can choose to stay
-  where you are and ask a question without moving.).
-
-- You can move vertically and horizontally, forward and back through the Corridor, but
-  not diagonally.
-
-- Always try to enter a room (at the start, any
-  room will do). You don’t need an exact roll
-  to enter a room; if your roll would’ve taken
-  you beyond the room, just finish your
-  move early and stop in the room.
+- Roll the dice and move your character token to a highlighted position on the board.(Or, if your token was moved by another player since your last turn, you can choose to stay where you are and ask a question without moving)
 
 - If you’re in a room that has a Secret Passage to another room, you can move
-into the other room at the start of your turn without rolling the dice. 
+  into the other room at the start of your turn without rolling the dice.
 
 - You cannot pass through one room and into another or into the Corridor on a single turn;
-you must stop and ask a question whenever you enter a room.
+  you must stop and raise a suspicion whenever you enter a room.
 
 #### Then make a Suspicion and get an answer
 
@@ -86,16 +74,11 @@ you must stop and ask a question whenever you enter a room.
   Hint! Try to ask about suspects, weapons and
   rooms you haven’t crossed off your CLUE Sheet.
 
-- The Next player must try to answer your question. If they have any of
-  the cards you asked about they must show one of those to you secretly. They should never
-  show you more than one card!
+- The Next player must try to answer your question. If they have any of the cards you suspected, they will show a card to invalidate the suspicion. If they don’t have any of the cards, invalidation will go to the next player.
 
-- If they don’t have any of the cards you asked about, they just
-  say "Pass” and the question passes to the next
-  player and so on until you have been shown one card or all other Players have answered.
+#### Finally, end your turn
 
-- Now your turn is over. No matter who answered your
-  question, the turn moves to next Player.
+- Now you can end your turn. No matter who answered your question, the turn goes to next player.
 
 #### Player Tips
 
@@ -104,6 +87,10 @@ you must stop and ask a question whenever you enter a room.
 
 - Once you’ve crossed off everybody’s cards on your CLUE Sheet, YOU’RE
   READY TO SOLVE THE MURDER!
+
+#### Secret Passages
+
+- The Rooms in opposite corners of the mansion are connected by Secret Passages. If you’re in one of these Rooms at the start of your turn, you may, if you wish, use a Secret Passage instead of rolling.
 
 #### Make an Accusation!
 
